@@ -1,3 +1,3 @@
-# [BreachFlash](https://jgarciaheredero.github.io/breach-flash/)
+# [BreachFlash](https://breachflash.pages.dev/)
 
-Public feed reader and distribution for BreachFlash. The scheduled job collects news leads for verification. The signals branch holds only the latest encrypted inbox. The website is published from gh-pages. See the [methodology and credits](https://jgarciaheredero.github.io/breach-flash/en/methodology/). Historical data adapted from [FM CyberSecurity](https://fmcybersecurity.com/en/insights/attacks/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+This public reader gathers leads for verification. The signals branch holds only the latest encrypted inbox. The website is published separately on Cloudflare Pages. Read about our [methodology and credits](https://breachflash.pages.dev/en/methodology/). Historical data adapted from [FM CyberSecurity](https://fmcybersecurity.com/en/insights/attacks/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
